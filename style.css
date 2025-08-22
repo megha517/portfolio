@@ -1,0 +1,57 @@
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 20px;
+      padding: 0;
+    }
+
+    .resume {
+      background-color: #ffffff;
+      padding: 20px;
+      border: 1px solid #000;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    img {
+      width: 150px;
+      height: auto;
+      border: 1px solid #000;
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    p, li {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      margin: 20px 0;
+    }
+  </style>
